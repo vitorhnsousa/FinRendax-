@@ -1,0 +1,36 @@
+{
+  "name": "finrendax",
+  "version": "0.1.0",
+  "description": "Um aplicativo de educação financeira e renda extra",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "web",
+    "mobile"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspaces --parallel",
+    "dev:backend": "npm run dev -w backend",
+    "dev:web": "npm run dev -w web",
+    "dev:mobile": "npm run dev -w mobile",
+    "build": "npm run build --workspaces",
+    "build:backend": "npm run build -w backend",
+    "build:web": "npm run build -w web",
+    "build:mobile": "npm run build -w mobile",
+    "test": "npm run test --workspaces",
+    "test:watch": "npm run test:watch --workspaces",
+    "lint": "npm run lint --workspaces",
+    "lint:fix": "npm run lint:fix --workspaces",
+    "type-check": "npm run type-check --workspaces"
+  },
+  "keywords": [
+    "educacao-financeira",
+    "investimentos",
+    "renda-extra",
+    "fintech",
+    "mobile",
+    "web"
+  ],
+  "author": "Vitor Sousa",
+  "license": "MIT"
+}
